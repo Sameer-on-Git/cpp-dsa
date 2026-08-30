@@ -1,2 +1,6 @@
 # cpp-dsa
-My C++ Data Structures and Algorithms practice and implementations.
+
+## About
+
+This repository contains my C++ Data Structures and Algorithms practice and implementations.
+
